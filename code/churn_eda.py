@@ -1,3 +1,5 @@
+#EDA of the data given using the merged file 
+
 #=================================
 from pathlib import Path
 import pandas as pd
